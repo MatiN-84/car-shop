@@ -12,10 +12,13 @@ function CarsList({ data }) {
 
   return (
     <div className={styles.container}>
-      <div className={styles.back} onClick={backHandler}>
-        <Back />
-        <p>back</p>
-      </div>
+      {!(router.pathname === "/cars") ? (
+        <div className={styles.back} onClick={backHandler}>
+          <Back />
+          <p>back</p>
+        </div>
+      ) : null}
+
       <div className={styles.cards}>
         {data.map((item) => (
           <Card key={item.id} {...item} />
