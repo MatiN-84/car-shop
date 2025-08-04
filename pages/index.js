@@ -1,13 +1,12 @@
-
+import { useRouter } from "next/router";
+import { useEffect } from "react";
 
 function Index() {
-
-
-  return (
-    <div>
-
-    </div>
-  );
+  const router = useRouter()
+  useEffect(()=> {
+    router.replace("/cars")
+  },[])
+  return null
 }
 
 export default Index;
