@@ -6,10 +6,10 @@ function Layout({ children }) {
     <>
       <header className={styles.header}>
         <Link href="/">
-          {" "}
-          <h2>Cars</h2>
+          {" "}    
+          <h2>Cars</h2></Link>
           <p>choose and buy your car</p>
-        </Link>
+        
       </header>
       <div>{children}</div>
       <footer className={styles.footer}>MatiN Next.js courses | BotoCar Project &copy;</footer>
